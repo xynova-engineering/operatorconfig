@@ -18,7 +18,7 @@ go list -m -f '{{.Dir}}' github.com/behaviorengineering/operatorconfig
 
 ## SonarCloud
 
-This repository is scanned by SonarCloud. The SonarCloud organization is `behaviorengineering`. The project key is `behaviorengineering_operatorconfig`.
+This repository is scanned by SonarCloud. The SonarCloud organization is `xynova-engineering`. The project key is `xynova-engineering_operatorconfig`.
 
 SonarCloud uses Autoscan (automatic analysis) on `main` and on pull requests. The quality gate requires new-code security rating A.
 
