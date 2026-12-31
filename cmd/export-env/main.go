@@ -111,8 +111,8 @@ func printAgentGuide() {
 Purpose: Resolve declared secrets (env → keyring → optional SOPS file) and write a dotenv or leave env set for a child process.
 
 Agent harness:
-  AGENTS.md and ai-copilots/ live in the operatorconfig module root.
-  Load ai-copilots/skills/operatorconfig/SKILL.md before inventing Keychain or sops shell steps.
+  AGENTS.md and .agents/ live in the operatorconfig module root.
+  Load .agents/skills/operatorconfig/SKILL.md before inventing Keychain or sops shell steps.
 
 Inspect (safe):
   export-env --app <app> --secrets NAME --dry-run
