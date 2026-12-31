@@ -37,7 +37,7 @@ go run ./cmd/export-env --app myapp --secrets API_TOKEN --out .env.deploy
 
 Bare `export-env` prints the agent operating guide.
 
-See `ai-copilots/skills/operatorconfig/SKILL.md` for operator guidance.
+See `.agents/skills/operatorconfig/SKILL.md` for operator guidance.
 
 ## Releases
 
