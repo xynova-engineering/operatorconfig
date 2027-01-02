@@ -1,7 +1,7 @@
 ---
 name: operatorconfig
 description: >-
-  Operate github.com/behaviorengineering/operatorconfig: XDG config discovery,
+  Operate github.com/xynova-engineering/operatorconfig: XDG config discovery,
   Viper YAML load, env then keyring then optional SOPS secrets, YAML secrets
   list, Options.Keyring and Options.SecretFile injection, and host secret set
   CLI (positional ENV, hidden prompt). Use when wiring Load, ResolveConfigPath,
@@ -14,7 +14,7 @@ description: >-
 
 ## Public API
 
-Package: `github.com/behaviorengineering/operatorconfig/pkg/operatorconfig`
+Package: `github.com/xynova-engineering/operatorconfig/pkg/operatorconfig`
 
 - `ResolveConfigPath(Options)` — override flag/env, then XDG file, then `ExtraPaths`
 - `Load(Options)` — read YAML when found, `ResolveSecrets`, `ApplyEnvDefaults` (`Options.EnvDefaults`), then expand `${VAR}`; parse top-level `secrets:` when `Options.Secrets` is empty
