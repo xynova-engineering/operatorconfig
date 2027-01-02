@@ -1,4 +1,4 @@
-module github.com/behaviorengineering/operatorconfig
+module github.com/xynova-engineering/operatorconfig
 
 go 1.27.0
 

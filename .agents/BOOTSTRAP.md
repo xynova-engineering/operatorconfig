@@ -1,13 +1,13 @@
 # Link the operatorconfig skills into another project
 
-For an AI agent working in a project that uses `github.com/behaviorengineering/operatorconfig`. Inside this repository there is nothing to do: Cursor and Codex read `.agents/skills`, and each computer makes its own links for Claude Code in `.claude/skills`, named `octo_<skill>`, and git doesn't track them.
+For an AI agent working in a project that uses `github.com/xynova-engineering/operatorconfig`. Inside this repository there is nothing to do: Cursor and Codex read `.agents/skills`, and each computer makes its own links for Claude Code in `.claude/skills`, named `octo_<skill>`, and git doesn't track them.
 
 MUST NOT copy a skill unless links do not work on this computer and the user approves the copy.
 
 ## 1. Find the module
 
 ```bash
-MOD="$(go list -m -f '{{.Dir}}' github.com/behaviorengineering/operatorconfig)"
+MOD="$(go list -m -f '{{.Dir}}' github.com/xynova-engineering/operatorconfig)"
 test -d "$MOD/.agents/skills" || echo "no .agents/skills under $MOD"
 ```
 
