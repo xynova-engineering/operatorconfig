@@ -10,7 +10,7 @@ This module is a Go library for operator config discovery and secret resolution.
 
 ## Where agents find the skills
 
-Skills live in `.agents/skills/`. Cursor and Codex read that folder themselves, and Claude Code finds each skill through a link in `.claude/skills/`. A project that uses this module links them once with [.agents/BOOTSTRAP.md](.agents/BOOTSTRAP.md).
+Skills live in `.agents/skills/`. Cursor and Codex read that folder themselves, and Claude Code finds each skill through a link in `.claude/skills/` that each computer makes for itself. Git doesn't track those links. A project that uses this module links them once with [.agents/BOOTSTRAP.md](.agents/BOOTSTRAP.md).
 
 ```bash
 go list -m -f '{{.Dir}}' github.com/behaviorengineering/operatorconfig
